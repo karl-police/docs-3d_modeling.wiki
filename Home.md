@@ -1,5 +1,1 @@
-Index
-
-
-
-# [Blender](wiki/blender)
+Home
