@@ -60,6 +60,8 @@ With the same concept of "Parents" and "Childs", bones move relatively to that c
 **NOTE:** Generally in games at least, you'd parent all bones into a **Root Bone**, and move on from there. Where the Root Bone is responsible for moving the entire Model _(for purposes of animation and etc.)_
 
 For **Player Models** as example, you'd want the root to be at the same position, to avoid issues for changing/swapping the Player Model. This may depend on game engine and etc. so it's useful to test or look-up their docs first.
+
+Same should go for child bones on certain things as well.
 ***
 
 
