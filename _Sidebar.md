@@ -2,4 +2,4 @@
 
 ## Blender
 * ### [Armatures and Bones](wiki/Armatures-and-Bones)
-* ### [Blender: Animating](wiki/Blender-Animating)
+* ### [Blender: Animating](wiki/Blender:-Animating)
