@@ -1,4 +1,4 @@
 ## [Home](wiki/home)
 
-## [Blender](wiki/blender)
+## Blender
 * ### [Armatures and Bones](wiki/Armatures-and-Bones)
