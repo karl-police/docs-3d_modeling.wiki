@@ -1,4 +1,4 @@
-### Home
-[Home](wiki/home)
+# [Home](wiki)
 
-[Armatures and Animating](https://github.com/karl-police/docs-3d_modeling/wiki/Armatures-and-Animating)
+# [Blender](wiki/blender)
+[Armatures and Animating](wiki/Armatures-and-Animating)
