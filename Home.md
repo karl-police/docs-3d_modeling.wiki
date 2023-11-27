@@ -1,4 +1,4 @@
-Welcome to the docs-3d_modeling wiki!
+Index
 
 
 
